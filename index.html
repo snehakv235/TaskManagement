@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>to do list</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+   
+</head>
+<body>
+    <div class="container">
+<div class="head" >
+    <h1 id="heading">TO-DO LIST</h1>
+    <form>
+    <div class="input-container">
+    
+        <input type="text" class="input-box" placeholder="enter your task">
+        <button class="submit" title="add task">+<br>
+       
+
+   
+</div>
+
+
+</form>
+<button class="view">view</button>
+</div>
+
+</div>
+ <div class="todo-container">
+    <ul class="to-dolist" style="display: none;">
+
+    </ul><!--here in this space the list will placed when we push it dynamically -->
+    <button class="return" style="display: none;">return</button>
+</div>
+
+    <script src="script.js"></script>
+    <div id="toast" class="hidden">this is a toast message</div>
+</body>
+</html>
